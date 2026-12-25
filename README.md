@@ -43,12 +43,7 @@ Overall scores for SynthResume and RealResume, field-level results, and cross-li
 
 ## Parsing demo
 
-<div align="center">
-<video width="640" height="360" controls>
-  <source src="./assets/SmartResume.mp4" type="video/mp4">
-  Your browser does not support HTML5 video.
-</video>
-</div>
+https://github.com/user-attachments/assets/52620223-d932-41c0-b54b-472aa3731925
 
 Use the [🌐 SmartResume online demo](https://modelscope.cn/studios/Alibaba-EI/SmartResumeDemo?mode=full) to upload a resume, inspect the extracted sections, and export structured JSON. For local use, start the [web service](#web-demo).
 

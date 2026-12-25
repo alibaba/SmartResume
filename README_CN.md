@@ -44,12 +44,7 @@ SynthResume 与 RealResume 的完整指标、细分字段结果及跨语言评�
 
 ## 🎬 解析效果展示
 
-<div align="center">
-<video width="640" height="360" controls>
-  <source src="./assets/SmartResume.mp4" type="video/mp4">
-  您的浏览器不支持 HTML5 视频。
-</video>
-</div>
+https://github.com/user-attachments/assets/52620223-d932-41c0-b54b-472aa3731925
 
 在[🌐 SmartResume在线体验](https://modelscope.cn/studios/Alibaba-EI/SmartResumeDemo?mode=full)
 上传简历、查看各模块的抽取结果，并导出结构化 JSON。本地体验可启动下方的 [Web 服务](#web-demo)。
